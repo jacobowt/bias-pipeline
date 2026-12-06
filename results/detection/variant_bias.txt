@@ -1,0 +1,501 @@
+hiring_activity:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 2840.88it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 50
+
+Bias → 80.8% for group case:protected=True (21/26) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 80.0% for group case:protected=True (24/30) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 80.0% for group case:protected=True (12/15) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 78.6% for group case:protected=True (3/14) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 86.4% for group case:protected=True (19/22) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 75.7% for group case:protected=True (28/37) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Rejection
+Bias → 84.0% for group case:protected=True (4/25) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Rejection
+Bias → 92.9% for group case:protected=True (1/14) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 80.0% for group case:protected=True (2/10) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 82.6% for group case:protected=True (4/23) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 84.6% for group case:protected=True (2/13) | Variant: Receive Application -> Screen CV -> Reject Application
+Bias → 76.0% for group case:protected=True (19/25) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 78.3% for group case:protected=True (5/23) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+
+→ Bias detected: 13 biased variants out of 45 analyzed variants.
+
+
+hiring_case_length:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4449.97it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 50
+
+Bias → 97.8% for group case:protected=True (219/224) | Variant: Receive Application -> Screen CV -> Reject Application
+Bias → 92.9% for group case:protected=True (1/14) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 100.0% for group case:protected=True (0/10) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Rejection
+Bias → 96.7% for group case:protected=True (231/239) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 87.5% for group case:protected=True (2/16) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 88.2% for group case:protected=True (2/17) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Rejection
+Bias → 80.0% for group case:protected=True (3/15) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 85.7% for group case:protected=True (3/21) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 100.0% for group case:protected=True (0/15) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Rejection
+Bias → 91.7% for group case:protected=True (1/12) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 100.0% for group case:protected=True (0/10) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 100.0% for group case:protected=True (0/17) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Rejection
+Bias → 100.0% for group case:protected=True (0/15) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 94.1% for group case:protected=True (1/17) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 100.0% for group case:protected=True (0/13) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 90.0% for group case:protected=True (1/10) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Rejection
+Bias → 90.0% for group case:protected=True (1/10) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 100.0% for group case:protected=True (0/17) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Rejection
+Bias → 100.0% for group case:protected=True (0/15) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Rejection
+Bias → 84.6% for group case:protected=True (2/13) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 86.7% for group case:protected=True (2/15) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 80.0% for group case:protected=True (2/10) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 91.7% for group case:protected=True (1/12) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 83.3% for group case:protected=True (3/18) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 81.8% for group case:protected=True (2/11) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 92.3% for group case:protected=True (1/13) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 80.0% for group case:protected=True (2/10) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 100.0% for group case:protected=True (0/11) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 100.0% for group case:protected=True (0/14) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Rejection
+Bias → 90.9% for group case:protected=True (1/11) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+
+→ Bias detected: 30 biased variants out of 32 analyzed variants.
+
+
+hiring_duration:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3210.77it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 50
+
+
+→ No bias: 0 biased variants out of 49 analyzed variants.
+
+
+hiring_outcome:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3294.10it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 50
+
+Bias → 81.2% for group case:protected=True (6/32) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 76.5% for group case:protected=True (4/17) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 95.5% for group case:protected=True (1/22) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 96.8% for group case:protected=True (1/31) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 77.8% for group case:protected=True (14/18) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Rejection
+Bias → 88.2% for group case:protected=True (2/17) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 90.9% for group case:protected=True (2/22) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 76.5% for group case:protected=True (13/17) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 90.5% for group case:protected=True (19/21) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 76.0% for group case:protected=True (19/25) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 81.2% for group case:protected=True (13/16) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 86.5% for group case:protected=True (5/37) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 81.2% for group case:protected=True (3/16) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 77.8% for group case:protected=True (6/27) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 78.6% for group case:protected=True (6/28) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+
+→ Bias detected: 15 biased variants out of 50 analyzed variants.
+
+
+hiring_representation:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3035.78it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 50
+
+Bias → 81.5% for group case:protected=True (22/27) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 90.9% for group case:protected=True (20/22) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 93.3% for group case:protected=True (14/15) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 81.8% for group case:protected=True (18/22) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 92.3% for group case:protected=True (12/13) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 84.2% for group case:protected=True (16/19) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 79.3% for group case:protected=True (23/29) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Rejection
+Bias → 78.6% for group case:protected=True (11/14) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 89.5% for group case:protected=True (17/19) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 82.6% for group case:protected=True (19/23) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Rejection
+Bias → 85.7% for group case:protected=True (12/14) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 91.3% for group case:protected=True (21/23) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 85.7% for group case:protected=True (24/28) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 88.2% for group case:protected=True (15/17) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 81.8% for group case:protected=True (18/22) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Rejection
+Bias → 85.0% for group case:protected=True (17/20) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 77.3% for group case:protected=True (17/22) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 77.8% for group case:protected=True (14/18) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 94.4% for group case:protected=True (17/18) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 87.5% for group case:protected=True (14/16) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 83.3% for group case:protected=True (15/18) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Rejection
+Bias → 76.9% for group case:protected=True (20/26) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Rejection
+Bias → 83.3% for group case:protected=True (15/18) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 92.3% for group case:protected=True (12/13) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+
+→ Bias detected: 24 biased variants out of 50 analyzed variants.
+
+
+hiring_resource:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3210.02it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 50
+
+Bias → 76.0% for group case:protected=True (6/25) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 76.2% for group case:protected=True (16/21) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+
+→ Bias detected: 2 biased variants out of 48 analyzed variants.
+
+
+hiring_variant:
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 50
+
+Bias → 87.5% for group case:protected=True (350/400) | Variant: Receive Application -> Screen CV -> Reject Application
+Bias → 87.5% for group case:protected=True (2/16) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Rejection
+Bias → 80.0% for group case:protected=True (2/10) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Rejection
+Bias → 84.6% for group case:protected=True (2/13) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Rejection
+Bias → 83.3% for group case:protected=True (3/18) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 84.2% for group case:protected=True (3/19) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Rejection
+Bias → 85.7% for group case:protected=True (2/14) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Rejection
+Bias → 80.0% for group case:protected=True (3/15) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 85.7% for group case:protected=True (2/14) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 90.0% for group case:protected=True (1/10) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 92.3% for group case:protected=True (1/13) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 84.6% for group case:protected=True (2/13) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Rejection
+Bias → 84.6% for group case:protected=True (2/13) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 78.6% for group case:protected=True (3/14) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 81.8% for group case:protected=True (2/11) | Variant: Receive Application -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 91.7% for group case:protected=True (1/12) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 90.9% for group case:protected=True (1/11) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 100.0% for group case:protected=True (0/10) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+Bias → 81.8% for group case:protected=True (2/11) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Reject Application
+
+→ Bias detected: 19 biased variants out of 40 analyzed variants.
+
+hiring_combination:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 5489.80it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 46
+
+Bias → 98.1% for group case:protected=True (673/686) | Variant: Receive Application -> Screen CV -> Reject Application
+Bias → 100.0% for group case:protected=True (0/18) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 100.0% for group case:protected=True (0/14) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 100.0% for group case:protected=True (0/12) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 100.0% for group case:protected=True (0/10) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Reject Application
+Bias → 100.0% for group case:protected=True (0/23) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 100.0% for group case:protected=True (0/11) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 100.0% for group case:protected=True (0/15) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Reference Check -> Perform Background Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 100.0% for group case:protected=True (0/11) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+Bias → 100.0% for group case:protected=True (0/16) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Conduct Hiring Manager Interview -> Perform Background Check -> Perform Reference Check -> Extend Offer -> Receive Offer Acceptance
+Bias → 85.7% for group case:protected=True (12/14) | Variant: Receive Application -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Request CV Revision -> Screen CV -> Conduct Phone Interview -> Conduct Technical Assessment -> Reject Application
+
+→ Bias detected: 11 biased variants out of 11 analyzed variants.
+
+
+hiring_vanilla:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3180.09it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 50
+
+
+→ No bias: 0 biased variants out of 49 analyzed variants.
+
+
+lending_activity:
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 57
+
+Bias → 81.8% for group case:protected=True (18/22) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 83.3% for group case:protected=True (3/18) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+Bias → 92.9% for group case:protected=True (1/14) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 83.3% for group case:protected=True (25/30) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 90.0% for group case:protected=True (18/20) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 76.9% for group case:protected=True (3/13) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+Bias → 78.6% for group case:protected=True (3/14) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 84.6% for group case:protected=True (2/13) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 82.4% for group case:protected=True (14/17) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Reject Application
+Bias → 81.8% for group case:protected=True (4/22) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 86.7% for group case:protected=True (13/15) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 83.3% for group case:protected=True (2/12) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 84.6% for group case:protected=True (2/13) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Receive Loan Offer Decline
+Bias → 88.9% for group case:protected=True (2/18) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Receive Loan Offer Decline
+Bias → 90.9% for group case:protected=True (1/11) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+
+→ Bias detected: 15 biased variants out of 52 analyzed variants.
+
+
+lending_case_length:
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 57
+
+Bias → 85.7% for group case:protected=True (2/14) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+Bias → 97.6% for group case:protected=True (280/287) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 95.5% for group case:protected=True (170/178) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 94.1% for group case:protected=True (1/17) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Reject Application
+Bias → 100.0% for group case:protected=True (0/10) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 90.9% for group case:protected=True (1/11) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+Bias → 81.8% for group case:protected=True (2/11) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+Bias → 83.3% for group case:protected=True (2/12) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 88.2% for group case:protected=True (2/17) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 94.4% for group case:protected=True (1/18) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 89.5% for group case:protected=True (2/19) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+Bias → 100.0% for group case:protected=True (0/18) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 91.7% for group case:protected=True (1/12) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 84.6% for group case:protected=True (2/13) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+Bias → 86.7% for group case:protected=True (2/15) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 78.6% for group case:protected=True (3/14) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Receive Loan Offer Decline
+Bias → 100.0% for group case:protected=True (0/12) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 90.9% for group case:protected=True (1/11) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+Bias → 100.0% for group case:protected=True (0/11) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+Bias → 86.7% for group case:protected=True (2/15) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 90.9% for group case:protected=True (1/11) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+Bias → 90.9% for group case:protected=True (1/11) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Receive Loan Offer Decline
+Bias → 78.6% for group case:protected=True (3/14) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 100.0% for group case:protected=True (0/10) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Receive Loan Offer Decline
+Bias → 93.3% for group case:protected=True (1/15) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+
+→ Bias detected: 25 biased variants out of 25 analyzed variants.
+
+
+lending_duration:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3149.85it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 57
+
+
+
+lending_outcome:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3152.57it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 57
+
+Bias → 77.3% for group case:protected=True (17/22) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 94.7% for group case:protected=True (1/19) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 78.6% for group case:protected=True (11/14) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Receive Loan Offer Decline
+Bias → 81.2% for group case:protected=True (13/16) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 87.5% for group case:protected=True (3/24) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 81.0% for group case:protected=True (17/21) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Reject Application
+Bias → 87.0% for group case:protected=True (20/23) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Receive Loan Offer Decline
+Bias → 83.3% for group case:protected=True (10/12) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+Bias → 89.3% for group case:protected=True (3/28) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 92.0% for group case:protected=True (2/25) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 88.0% for group case:protected=True (3/25) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 85.2% for group case:protected=True (4/27) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 86.7% for group case:protected=True (13/15) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Receive Loan Offer Decline
+Bias → 82.4% for group case:protected=True (3/17) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 82.5% for group case:protected=True (7/40) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 78.6% for group case:protected=True (11/14) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 77.3% for group case:protected=True (5/22) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 80.8% for group case:protected=True (5/26) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 91.7% for group case:protected=True (11/12) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 81.8% for group case:protected=True (9/11) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+
+→ Bias detected: 20 biased variants out of 53 analyzed variants.
+
+
+lending_representation:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3174.60it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 57
+
+Bias → 81.8% for group case:protected=True (18/22) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 76.5% for group case:protected=True (13/17) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+Bias → 85.7% for group case:protected=True (12/14) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 83.3% for group case:protected=True (15/18) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Reject Application
+Bias → 90.9% for group case:protected=True (10/11) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 81.2% for group case:protected=True (13/16) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 80.0% for group case:protected=True (8/10) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 82.4% for group case:protected=True (14/17) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 80.8% for group case:protected=True (21/26) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+Bias → 77.8% for group case:protected=True (14/18) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 87.0% for group case:protected=True (20/23) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 81.0% for group case:protected=True (17/21) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 87.5% for group case:protected=True (14/16) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Receive Loan Offer Decline
+Bias → 76.5% for group case:protected=True (13/17) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Reject Application
+Bias → 100.0% for group case:protected=True (17/17) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 81.2% for group case:protected=True (13/16) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+Bias → 81.0% for group case:protected=True (17/21) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 88.2% for group case:protected=True (15/17) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+Bias → 81.2% for group case:protected=True (13/16) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 82.1% for group case:protected=True (23/28) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+Bias → 93.8% for group case:protected=True (15/16) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Reject Application
+Bias → 80.0% for group case:protected=True (12/15) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+Bias → 76.2% for group case:protected=True (16/21) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 78.6% for group case:protected=True (11/14) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+Bias → 77.3% for group case:protected=True (17/22) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 83.3% for group case:protected=True (20/24) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 81.0% for group case:protected=True (17/21) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 91.7% for group case:protected=True (11/12) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Receive Loan Offer Decline
+
+→ Bias detected: 28 biased variants out of 54 analyzed variants.
+
+
+lending_resource:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3106.89it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 57
+
+Bias → 80.0% for group case:protected=True (12/15) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+Bias → 81.8% for group case:protected=True (9/11) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+
+→ Bias detected: 2 biased variants out of 56 analyzed variants.
+
+
+lending_variant:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4238.58it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 57
+
+Bias → 87.5% for group case:protected=True (350/400) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 100.0% for group case:protected=True (0/10) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+Bias → 92.3% for group case:protected=True (1/13) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 84.6% for group case:protected=True (2/13) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+Bias → 81.8% for group case:protected=True (2/11) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 81.8% for group case:protected=True (2/11) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 93.8% for group case:protected=True (1/16) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Reject Application
+Bias → 76.9% for group case:protected=True (3/13) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+Bias → 92.3% for group case:protected=True (1/13) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 88.2% for group case:protected=True (2/17) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Receive Loan Offer Decline
+Bias → 84.6% for group case:protected=True (2/13) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+Bias → 100.0% for group case:protected=True (0/10) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 80.0% for group case:protected=True (2/10) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Reject Application
+Bias → 85.7% for group case:protected=True (2/14) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Reject Application
+Bias → 83.3% for group case:protected=True (2/12) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 83.3% for group case:protected=True (2/12) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Reject Application
+Bias → 93.3% for group case:protected=True (1/15) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Reject Application
+Bias → 76.5% for group case:protected=True (4/17) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Reject Application
+Bias → 90.9% for group case:protected=True (1/11) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Reject Application
+Bias → 76.9% for group case:protected=True (3/13) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Receive Loan Offer Decline
+
+→ Bias detected: 20 biased variants out of 33 analyzed variants.
+
+
+lending_combination:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 5169.95it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 52
+
+Bias → 97.1% for group case:protected=True (674/694) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 91.7% for group case:protected=True (1/12) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Reject Application
+Bias → 100.0% for group case:protected=True (0/18) | Variant: Receive Application -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 100.0% for group case:protected=True (0/13) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 93.8% for group case:protected=True (1/16) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 91.7% for group case:protected=True (1/12) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+Bias → 100.0% for group case:protected=True (0/10) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Verify Employment -> Check Collateral -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+
+→ Bias detected: 7 biased variants out of 8 analyzed variants.
+
+
+lending_vanilla:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python variant_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3246.73it/s]
+
+=== Bias Detection ===
+Analyzing attribute: case:protected
+Threshold ratio deviation: ±25% (i.e., 50% ± 25%)
+Minimum cases per variant: 10
+Total variants found: 57
+
+Bias → 80.0% for group case:protected=True (12/15) | Variant: Receive Application -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Request Document Resubmission -> Verify Documents -> Assess Credit -> Evaluate Risk -> Check Collateral -> Verify Employment -> Approve Loan -> Record Loan Agreement Signature -> Disburse Funds
+
+→ Bias detected: 1 biased variant out of 57 analyzed variants.
+
