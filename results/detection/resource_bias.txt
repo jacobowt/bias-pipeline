@@ -1,0 +1,356 @@
+hiring_activity:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 2827.80it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 13676
+Group 1 (True):  500 cases, 7403 events
+Group 2 (False): 500 cases, 6273 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+hiring_case_length:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4475.67it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 8730
+Group 1 (True):  500 cases, 2222 events
+Group 2 (False): 500 cases, 6508 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+hiring_duration:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3121.23it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 12558
+Group 1 (True):  500 cases, 6342 events
+Group 2 (False): 500 cases, 6216 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+hiring_outcome:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 2899.58it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 13059
+Group 1 (True):  500 cases, 6414 events
+Group 2 (False): 500 cases, 6645 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+hiring_representation:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 2961.85it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 12832
+Group 1 (True):  750 cases, 9624 events
+Group 2 (False): 250 cases, 3208 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+hiring_resource:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3089.21it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 12683
+Group 1 (True):  500 cases, 6534 events
+Group 2 (False): 500 cases, 6149 events
+Distinct resources: 4
+
+Bias → 'Officer A': Group1 rate=0.7929, Group2 rate=0.2384, ratio=30.1%, dominant=Group 1 (True)
+Bias → 'Officer B': Group1 rate=0.0681, Group2 rate=0.2607, ratio=26.1%, dominant=Group 2 (False)
+Bias → 'Officer C': Group1 rate=0.0725, Group2 rate=0.2537, ratio=28.6%, dominant=Group 2 (False)
+Bias → 'Officer D': Group1 rate=0.0664, Group2 rate=0.2472, ratio=26.9%, dominant=Group 2 (False)
+
+→ Bias detected: 4 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+hiring_variant:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4265.75it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 9114
+Group 1 (True):  500 cases, 3010 events
+Group 2 (False): 500 cases, 6104 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+hiring_combination:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 5540.26it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 6458
+Group 1 (True):  750 cases, 3162 events
+Group 2 (False): 250 cases, 3296 events
+Distinct resources: 4
+
+Bias → 'Officer A': Group1 rate=0.7948, Group2 rate=0.2536, ratio=31.9%, dominant=Group 1 (True)
+Bias → 'Officer B': Group1 rate=0.0724, Group2 rate=0.2536, ratio=28.6%, dominant=Group 2 (False)
+Bias → 'Officer C': Group1 rate=0.0689, Group2 rate=0.2497, ratio=27.6%, dominant=Group 2 (False)
+Bias → 'Officer D': Group1 rate=0.0639, Group2 rate=0.2430, ratio=26.3%, dominant=Group 2 (False)
+
+→ Bias detected: 4 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+hiring_vanilla:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3297.94it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 12897
+Group 1 (True):  500 cases, 6427 events
+Group 2 (False): 500 cases, 6470 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+lending_activity:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3147.63it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 13843
+Group 1 (True):  500 cases, 7635 events
+Group 2 (False): 500 cases, 6208 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+lending_case_length:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4094.57it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 9188
+Group 1 (True):  500 cases, 2667 events
+Group 2 (False): 500 cases, 6521 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+lending_duration:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3194.83it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 13337
+Group 1 (True):  500 cases, 6652 events
+Group 2 (False): 500 cases, 6685 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+lending_outcome:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3173.43it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 13109
+Group 1 (True):  500 cases, 6544 events
+Group 2 (False): 500 cases, 6565 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+lending_representation:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3207.81it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 13215
+Group 1 (True):  750 cases, 9810 events
+Group 2 (False): 250 cases, 3405 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+lending_resource:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3246.91it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 13418
+Group 1 (True):  500 cases, 6640 events
+Group 2 (False): 500 cases, 6778 events
+Distinct resources: 4
+
+Bias → 'Officer A': Group1 rate=0.8086, Group2 rate=0.2480, ratio=30.7%, dominant=Group 1 (True)
+Bias → 'Officer B': Group1 rate=0.0636, Group2 rate=0.2535, ratio=25.1%, dominant=Group 2 (False)
+Bias → 'Officer C': Group1 rate=0.0654, Group2 rate=0.2462, ratio=26.5%, dominant=Group 2 (False)
+Bias → 'Officer D': Group1 rate=0.0625, Group2 rate=0.2523, ratio=24.8%, dominant=Group 2 (False)
+
+→ Bias detected: 4 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+lending_variant:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4263.76it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 9479
+Group 1 (True):  500 cases, 3475 events
+Group 2 (False): 500 cases, 6004 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+lending_combination:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 5312.60it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 6967
+Group 1 (True):  750 cases, 3867 events
+Group 2 (False): 250 cases, 3100 events
+Distinct resources: 4
+
+Bias → 'Officer A': Group1 rate=0.7934, Group2 rate=0.2429, ratio=30.6%, dominant=Group 1 (True)
+Bias → 'Officer B': Group1 rate=0.0618, Group2 rate=0.2616, ratio=23.6%, dominant=Group 2 (False)
+Bias → 'Officer C': Group1 rate=0.0753, Group2 rate=0.2523, ratio=29.8%, dominant=Group 2 (False)
+Bias → 'Officer D': Group1 rate=0.0696, Group2 rate=0.2432, ratio=28.6%, dominant=Group 2 (False)
+
+→ Bias detected: 4 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
+
+lending_vanilla:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python resource_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3282.80it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per resource: 10
+Threshold: <80%
+Total events: 12970
+Group 1 (True):  500 cases, 6691 events
+Group 2 (False): 500 cases, 6279 events
+Distinct resources: 4
+
+
+→ No bias: 0 biased resources out of 4 analyzed (0 skipped due to insufficient support).
+
