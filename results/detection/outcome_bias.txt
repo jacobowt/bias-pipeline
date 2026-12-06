@@ -1,0 +1,300 @@
+hiring_activity:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3181.18it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Receive Offer Acceptance
+Group 1 (True): 500 cases, 97 positive (19.4%)
+Group 2 (False): 500 cases, 129 positive (25.8%)
+Ratio of Outcome Difference (lower/higher): 75.2%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ Bias detected
+
+hiring_case_length:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4338.28it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Receive Offer Acceptance
+Group 1 (True): 500 cases, 12 positive (2.4%)
+Group 2 (False): 500 cases, 106 positive (21.2%)
+Ratio of Outcome Difference (lower/higher): 11.3%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ Bias detected
+
+
+hiring_duration:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3267.72it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Receive Offer Acceptance
+Group 1 (True): 500 cases, 115 positive (23.0%)
+Group 2 (False): 500 cases, 128 positive (25.6%)
+Ratio of Outcome Difference (lower/higher): 89.8%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ No bias
+
+
+hiring_outcome:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3219.20it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Receive Offer Acceptance
+Group 1 (True): 500 cases, 50 positive (10.0%)
+Group 2 (False): 500 cases, 250 positive (50.0%)
+Ratio of Outcome Difference (lower/higher): 20.0%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ Bias detected
+
+hiring_representation:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3271.55it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Receive Offer Acceptance
+Group 1 (True): 750 cases, 181 positive (24.1%)
+Group 2 (False): 250 cases, 48 positive (19.2%)
+Ratio of Outcome Difference (lower/higher): 79.6%
+Lower rate in: Group 2 (False)
+Threshold: <80%
+→ Bias detected
+
+
+hiring_resource:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3309.68it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Receive Offer Acceptance
+Group 1 (True): 500 cases, 119 positive (23.8%)
+Group 2 (False): 500 cases, 120 positive (24.0%)
+Ratio of Outcome Difference (lower/higher): 99.2%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ No bias
+
+
+hiring_variant:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4083.57it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Receive Offer Acceptance
+Group 1 (True): 500 cases, 33 positive (6.6%)
+Group 2 (False): 500 cases, 94 positive (18.8%)
+Ratio of Outcome Difference (lower/higher): 35.1%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ Bias detected
+
+
+hiring_combination:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 5410.60it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Receive Offer Acceptance
+Group 1 (True): 750 cases, 1 positive (0.1%)
+Group 2 (False): 250 cases, 134 positive (53.6%)
+Ratio of Outcome Difference (lower/higher): 0.2%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ Bias detected
+
+
+hiring_vanilla:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3257.52it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Receive Offer Acceptance
+Group 1 (True): 500 cases, 124 positive (24.8%)
+Group 2 (False): 500 cases, 103 positive (20.6%)
+Ratio of Outcome Difference (lower/higher): 83.1%
+Lower rate in: Group 2 (False)
+Threshold: <80%
+→ No bias
+
+
+lending_activity:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3057.94it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Disburse Funds
+Group 1 (True): 500 cases, 69 positive (13.8%)
+Group 2 (False): 500 cases, 92 positive (18.4%)
+Ratio of Outcome Difference (lower/higher): 75.0%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ Bias detected
+
+lending_case_length:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4293.32it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Disburse Funds
+Group 1 (True): 500 cases, 6 positive (1.2%)
+Group 2 (False): 500 cases, 105 positive (21.0%)
+Ratio of Outcome Difference (lower/higher): 5.7%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ Bias detected
+
+lending_duration:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3186.32it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Disburse Funds
+Group 1 (True): 500 cases, 107 positive (21.4%)
+Group 2 (False): 500 cases, 118 positive (23.6%)
+Ratio of Outcome Difference (lower/higher): 90.7%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ No bias
+
+
+lending_outcome:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3212.13it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Disburse Funds
+Group 1 (True): 500 cases, 50 positive (10.0%)
+Group 2 (False): 500 cases, 250 positive (50.0%)
+Ratio of Outcome Difference (lower/higher): 20.0%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ Bias detected
+
+
+lending_representation:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3175.95it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Disburse Funds
+Group 1 (True): 750 cases, 169 positive (22.5%)
+Group 2 (False): 250 cases, 53 positive (21.2%)
+Ratio of Outcome Difference (lower/higher): 94.1%
+Lower rate in: Group 2 (False)
+Threshold: <80%
+→ No bias
+
+
+lending_resource:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3097.05it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Disburse Funds
+Group 1 (True): 500 cases, 110 positive (22.0%)
+Group 2 (False): 500 cases, 116 positive (23.2%)
+Ratio of Outcome Difference (lower/higher): 94.8%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ No bias
+
+
+lending_variant:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4186.99it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Disburse Funds
+Group 1 (True): 500 cases, 31 positive (6.2%)
+Group 2 (False): 500 cases, 101 positive (20.2%)
+Ratio of Outcome Difference (lower/higher): 30.7%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ Bias detected
+
+
+lending_combination:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 5101.24it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Disburse Funds
+Group 1 (True): 750 cases, 6 positive (0.8%)
+Group 2 (False): 250 cases, 105 positive (42.0%)
+Ratio of Outcome Difference (lower/higher): 1.9%
+Lower rate in: Group 1 (True)
+Threshold: <80%
+→ Bias detected
+
+
+lending_vanilla:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python outcome_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3263.54it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Positive Outcome Activity: Disburse Funds
+Group 1 (True): 500 cases, 104 positive (20.8%)
+Group 2 (False): 500 cases, 102 positive (20.4%)
+Ratio of Outcome Difference (lower/higher): 98.1%
+Lower rate in: Group 2 (False)
+Threshold: <80%
+→ No bias
