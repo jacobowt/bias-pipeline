@@ -1,0 +1,278 @@
+hiring_activity:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+hiring_case_length:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+
+hiring_duration:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+
+hiring_outcome:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+hiring_representation:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 2970.11it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 250 (25.0%)
+True: 750 (75.0%)
+Smaller Group: 25.0%
+Threshold: 80.0%
+→ Bias detected
+
+hiring_resource:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+
+hiring_variant:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+hiring_combination:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 5188.73it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 250 (25.0%)
+True: 750 (75.0%)
+Smaller Group: 25.0%
+Threshold: 80.0%
+→ Bias detected
+
+
+hiring_vanilla:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+lending_activity:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+lending_case_length:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+lending_duration:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+
+lending_outcome:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+
+lending_representation:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3060.31it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 250 (25.0%)
+True: 750 (75.0%)
+Smaller Group: 25.0%
+Threshold: 80.0%
+→ Bias detected
+
+
+lending_resource:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+
+lending_variant:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
+
+lending_combination:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3060.31it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 250 (25.0%)
+True: 750 (75.0%)
+Smaller Group: 25.0%
+Threshold: 80.0%
+→ Bias detected
+
+
+lending_vanilla:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python representation_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3898.33it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Total Cases: 1000
+False: 500 (50.0%)
+True: 500 (50.0%)
+Smaller Group: 50.0%
+Threshold: 80.0%
+→ No bias
