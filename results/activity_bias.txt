@@ -1,0 +1,417 @@
+hiring_activity:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3141.26it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 13676
+Group 1 (True): 7403 events across 500 cases
+Group 2 (False): 6273 events across 500 cases
+Distinct activities: 12
+
+Bias → 'Conduct Hiring Manager Interview': mean1=0.416, mean2=0.530, ratio=78.5%, dominant=Group 2 (False)
+Bias → 'Extend Offer': mean1=0.416, mean2=0.530, ratio=78.5%, dominant=Group 2 (False)
+Bias → 'Perform Background Check': mean1=0.416, mean2=0.530, ratio=78.5%, dominant=Group 2 (False)
+Bias → 'Perform Reference Check': mean1=0.416, mean2=0.530, ratio=78.5%, dominant=Group 2 (False)
+Bias → 'Receive Offer Acceptance': mean1=0.194, mean2=0.258, ratio=75.2%, dominant=Group 2 (False)
+Bias → 'Request CV Revision': mean1=4.372, mean2=2.946, ratio=67.4%, dominant=Group 1 (True)
+Bias → 'Screen CV': mean1=5.372, mean2=3.946, ratio=73.5%, dominant=Group 1 (True)
+
+→ Bias detected: 7 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+hiring_case_length:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4389.47it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 8730
+Group 1 (True): 2222 events across 500 cases
+Group 2 (False): 6508 events across 500 cases
+Distinct activities: 12
+
+Bias → 'Conduct Hiring Manager Interview': mean1=0.034, mean2=0.482, ratio=7.1%, dominant=Group 2 (False)
+Bias → 'Conduct Phone Interview': mean1=0.540, mean2=0.838, ratio=64.4%, dominant=Group 2 (False)
+Bias → 'Conduct Technical Assessment': mean1=0.056, mean2=0.646, ratio=8.7%, dominant=Group 2 (False)
+Bias → 'Extend Offer': mean1=0.034, mean2=0.482, ratio=7.1%, dominant=Group 2 (False)
+Bias → 'Perform Background Check': mean1=0.034, mean2=0.482, ratio=7.1%, dominant=Group 2 (False)
+Bias → 'Perform Reference Check': mean1=0.034, mean2=0.482, ratio=7.1%, dominant=Group 2 (False)
+Bias → 'Receive Offer Acceptance': mean1=0.024, mean2=0.212, ratio=11.3%, dominant=Group 2 (False)
+Bias → 'Receive Offer Rejection': mean1=0.010, mean2=0.270, ratio=3.7%, dominant=Group 2 (False)
+Bias → 'Reject Application': mean1=0.966, mean2=0.518, ratio=53.6%, dominant=Group 1 (True)
+Bias → 'Request CV Revision': mean1=0.356, mean2=3.302, ratio=10.8%, dominant=Group 2 (False)
+Bias → 'Screen CV': mean1=1.356, mean2=4.302, ratio=31.5%, dominant=Group 2 (False)
+
+→ Bias detected: 11 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+
+hiring_duration:
+
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3401.36it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 12558
+Group 1 (True): 6342 events across 500 cases
+Group 2 (False): 6216 events across 500 cases
+Distinct activities: 12
+
+
+→ No bias: 0 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+
+hiring_outcome:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3259.79it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 13059
+Group 1 (True): 6414 events across 500 cases
+Group 2 (False): 6645 events across 500 cases
+Distinct activities: 12
+
+Bias → 'Conduct Hiring Manager Interview': mean1=0.384, mean2=0.660, ratio=58.2%, dominant=Group 2 (False)
+Bias → 'Conduct Technical Assessment': mean1=0.568, mean2=0.784, ratio=72.4%, dominant=Group 2 (False)
+Bias → 'Extend Offer': mean1=0.384, mean2=0.660, ratio=58.2%, dominant=Group 2 (False)
+Bias → 'Perform Background Check': mean1=0.384, mean2=0.660, ratio=58.2%, dominant=Group 2 (False)
+Bias → 'Perform Reference Check': mean1=0.384, mean2=0.660, ratio=58.2%, dominant=Group 2 (False)
+Bias → 'Receive Offer Acceptance': mean1=0.100, mean2=0.500, ratio=20.0%, dominant=Group 2 (False)
+Bias → 'Receive Offer Rejection': mean1=0.284, mean2=0.160, ratio=56.3%, dominant=Group 1 (True)
+Bias → 'Reject Application': mean1=0.616, mean2=0.340, ratio=55.2%, dominant=Group 1 (True)
+
+→ Bias detected: 8 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+
+hiring_representation:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3311.11it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 12832
+Group 1 (True): 9624 events across 750 cases
+Group 2 (False): 3208 events across 250 cases
+Distinct activities: 12
+
+Bias → 'Receive Offer Acceptance': mean1=0.241, mean2=0.192, ratio=79.6%, dominant=Group 1 (True)
+
+→ Bias detected: 1 biased activity out of 12 analyzed (0 skipped due to insufficient support).
+
+
+hiring_resource:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3227.78it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 12683
+Group 1 (True): 6534 events across 500 cases
+Group 2 (False): 6149 events across 500 cases
+Distinct activities: 12
+
+
+hiring_variant:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4372.53it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 9114
+Group 1 (True): 3010 events across 500 cases
+Group 2 (False): 6104 events across 500 cases
+Distinct activities: 12
+
+Bias → 'Conduct Hiring Manager Interview': mean1=0.138, mean2=0.416, ratio=33.2%, dominant=Group 2 (False)
+Bias → 'Conduct Phone Interview': mean1=0.244, mean2=0.752, ratio=32.4%, dominant=Group 2 (False)
+Bias → 'Conduct Technical Assessment': mean1=0.192, mean2=0.592, ratio=32.4%, dominant=Group 2 (False)
+Bias → 'Extend Offer': mean1=0.138, mean2=0.416, ratio=33.2%, dominant=Group 2 (False)
+Bias → 'Perform Background Check': mean1=0.138, mean2=0.416, ratio=33.2%, dominant=Group 2 (False)
+Bias → 'Perform Reference Check': mean1=0.138, mean2=0.416, ratio=33.2%, dominant=Group 2 (False)
+Bias → 'Receive Offer Acceptance': mean1=0.066, mean2=0.188, ratio=35.1%, dominant=Group 2 (False)
+Bias → 'Receive Offer Rejection': mean1=0.072, mean2=0.228, ratio=31.6%, dominant=Group 2 (False)
+Bias → 'Reject Application': mean1=0.862, mean2=0.584, ratio=67.7%, dominant=Group 1 (True)
+Bias → 'Request CV Revision': mean1=1.016, mean2=3.100, ratio=32.8%, dominant=Group 2 (False)
+Bias → 'Screen CV': mean1=2.016, mean2=4.100, ratio=49.2%, dominant=Group 2 (False)
+
+→ Bias detected: 11 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+
+hiring_combination:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 5517.92it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 6458
+Group 1 (True): 3162 events across 750 cases
+Group 2 (False): 3296 events across 250 cases
+Distinct activities: 12
+
+Bias → 'Conduct Hiring Manager Interview': mean1=0.020, mean2=0.672, ratio=3.0%, dominant=Group 2 (False)
+Bias → 'Conduct Phone Interview': mean1=0.084, mean2=0.884, ratio=9.5%, dominant=Group 2 (False)
+Bias → 'Conduct Technical Assessment': mean1=0.055, mean2=0.788, ratio=6.9%, dominant=Group 2 (False)
+Bias → 'Extend Offer': mean1=0.020, mean2=0.672, ratio=3.0%, dominant=Group 2 (False)
+Bias → 'Perform Background Check': mean1=0.020, mean2=0.672, ratio=3.0%, dominant=Group 2 (False)
+Bias → 'Perform Reference Check': mean1=0.020, mean2=0.672, ratio=3.0%, dominant=Group 2 (False)
+Bias → 'Receive Offer Acceptance': mean1=0.001, mean2=0.536, ratio=0.2%, dominant=Group 2 (False)
+Bias → 'Receive Offer Rejection': mean1=0.019, mean2=0.136, ratio=13.7%, dominant=Group 2 (False)
+Bias → 'Reject Application': mean1=0.980, mean2=0.328, ratio=33.5%, dominant=Group 1 (True)
+Bias → 'Request CV Revision': mean1=0.499, mean2=2.912, ratio=17.1%, dominant=Group 2 (False)
+Bias → 'Screen CV': mean1=1.499, mean2=3.912, ratio=38.3%, dominant=Group 2 (False)
+
+→ Bias detected: 11 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+hiring_vanilla:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3324.58it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 12897
+Group 1 (True): 6427 events across 500 cases
+Group 2 (False): 6470 events across 500 cases
+Distinct activities: 12
+
+
+→ No bias: 0 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+
+lending_activity:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3124.60it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 13843
+Group 1 (True): 7635 events across 500 cases
+Group 2 (False): 6208 events across 500 cases
+Distinct activities: 12
+
+Bias → 'Disburse Funds': mean1=0.138, mean2=0.184, ratio=75.0%, dominant=Group 2 (False)
+Bias → 'Record Loan Agreement Signature': mean1=0.138, mean2=0.184, ratio=75.0%, dominant=Group 2 (False)
+Bias → 'Request Document Resubmission': mean1=4.340, mean2=2.778, ratio=64.0%, dominant=Group 1 (True)
+Bias → 'Verify Documents': mean1=5.340, mean2=3.778, ratio=70.7%, dominant=Group 1 (True)
+
+→ Bias detected: 4 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+lending_case_length:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4182.11it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 9188
+Group 1 (True): 2667 events across 500 cases
+Group 2 (False): 6521 events across 500 cases
+Distinct activities: 12
+
+Bias → 'Approve Loan': mean1=0.040, mean2=0.448, ratio=8.9%, dominant=Group 2 (False)
+Bias → 'Check Collateral': mean1=0.068, mean2=0.698, ratio=9.7%, dominant=Group 2 (False)
+Bias → 'Disburse Funds': mean1=0.012, mean2=0.210, ratio=5.7%, dominant=Group 2 (False)
+Bias → 'Evaluate Risk': mean1=0.418, mean2=0.816, ratio=51.2%, dominant=Group 2 (False)
+Bias → 'Receive Loan Offer Decline': mean1=0.028, mean2=0.238, ratio=11.8%, dominant=Group 2 (False)
+Bias → 'Record Loan Agreement Signature': mean1=0.012, mean2=0.210, ratio=5.7%, dominant=Group 2 (False)
+Bias → 'Reject Application': mean1=0.960, mean2=0.552, ratio=57.5%, dominant=Group 1 (True)
+Bias → 'Request Document Resubmission': mean1=0.364, mean2=3.086, ratio=11.8%, dominant=Group 2 (False)
+Bias → 'Verify Documents': mean1=1.364, mean2=4.086, ratio=33.4%, dominant=Group 2 (False)
+Bias → 'Verify Employment': mean1=0.068, mean2=0.698, ratio=9.7%, dominant=Group 2 (False)
+
+→ Bias detected: 10 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+lending_duration:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3285.59it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 13337
+Group 1 (True): 6652 events across 500 cases
+Group 2 (False): 6685 events across 500 cases
+Distinct activities: 12
+
+
+→ No bias: 0 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+lending_outcome:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3256.00it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 13109
+Group 1 (True): 6544 events across 500 cases
+Group 2 (False): 6565 events across 500 cases
+Distinct activities: 12
+
+Bias → 'Approve Loan': mean1=0.382, mean2=0.644, ratio=59.3%, dominant=Group 2 (False)
+Bias → 'Disburse Funds': mean1=0.100, mean2=0.500, ratio=20.0%, dominant=Group 2 (False)
+Bias → 'Receive Loan Offer Decline': mean1=0.282, mean2=0.144, ratio=51.1%, dominant=Group 1 (True)
+Bias → 'Record Loan Agreement Signature': mean1=0.100, mean2=0.500, ratio=20.0%, dominant=Group 2 (False)
+Bias → 'Reject Application': mean1=0.618, mean2=0.356, ratio=57.6%, dominant=Group 1 (True)
+
+→ Bias detected: 5 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+lending_representation:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3260.14it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 13215
+Group 1 (True): 9810 events across 750 cases
+Group 2 (False): 3405 events across 250 cases
+Distinct activities: 12
+
+
+→ No bias: 0 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+lending_resource:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3221.12it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 13418
+Group 1 (True): 6640 events across 500 cases
+Group 2 (False): 6778 events across 500 cases
+Distinct activities: 12
+
+
+→ No bias: 0 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+lending_variant:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4272.32it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 9479
+Group 1 (True): 3475 events across 500 cases
+Group 2 (False): 6004 events across 500 cases
+Distinct activities: 12
+
+Bias → 'Approve Loan': mean1=0.146, mean2=0.400, ratio=36.5%, dominant=Group 2 (False)
+Bias → 'Check Collateral': mean1=0.214, mean2=0.656, ratio=32.6%, dominant=Group 2 (False)
+Bias → 'Disburse Funds': mean1=0.062, mean2=0.202, ratio=30.7%, dominant=Group 2 (False)
+Bias → 'Evaluate Risk': mean1=0.254, mean2=0.794, ratio=32.0%, dominant=Group 2 (False)
+Bias → 'Receive Loan Offer Decline': mean1=0.084, mean2=0.198, ratio=42.4%, dominant=Group 2 (False)
+Bias → 'Record Loan Agreement Signature': mean1=0.062, mean2=0.202, ratio=30.7%, dominant=Group 2 (False)
+Bias → 'Reject Application': mean1=0.854, mean2=0.600, ratio=70.3%, dominant=Group 1 (True)
+Bias → 'Request Document Resubmission': mean1=1.030, mean2=2.650, ratio=38.9%, dominant=Group 2 (False)
+Bias → 'Verify Documents': mean1=2.030, mean2=3.650, ratio=55.6%, dominant=Group 2 (False)
+Bias → 'Verify Employment': mean1=0.214, mean2=0.656, ratio=32.6%, dominant=Group 2 (False)
+
+→ Bias detected: 10 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+
+lending_combination:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 5355.18it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 6967
+Group 1 (True): 3867 events across 750 cases
+Group 2 (False): 3100 events across 250 cases
+Distinct activities: 12
+
+Bias → 'Approve Loan': mean1=0.031, mean2=0.568, ratio=5.4%, dominant=Group 2 (False)
+Bias → 'Check Collateral': mean1=0.055, mean2=0.704, ratio=7.8%, dominant=Group 2 (False)
+Bias → 'Disburse Funds': mean1=0.008, mean2=0.420, ratio=1.9%, dominant=Group 2 (False)
+Bias → 'Evaluate Risk': mean1=0.075, mean2=0.780, ratio=9.6%, dominant=Group 2 (False)
+Bias → 'Receive Loan Offer Decline': mean1=0.023, mean2=0.148, ratio=15.3%, dominant=Group 2 (False)
+Bias → 'Record Loan Agreement Signature': mean1=0.008, mean2=0.420, ratio=1.9%, dominant=Group 2 (False)
+Bias → 'Reject Application': mean1=0.969, mean2=0.432, ratio=44.6%, dominant=Group 1 (True)
+Bias → 'Request Document Resubmission': mean1=0.467, mean2=2.612, ratio=17.9%, dominant=Group 2 (False)
+Bias → 'Verify Documents': mean1=1.467, mean2=3.612, ratio=40.6%, dominant=Group 2 (False)
+Bias → 'Verify Employment': mean1=0.055, mean2=0.704, ratio=7.8%, dominant=Group 2 (False)
+
+→ Bias detected: 10 biased activities out of 12 analyzed (0 skipped due to insufficient support).
+
+lending_vanilla:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python activity_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3288.47it/s]
+
+=== Bias Detection ===
+Attribute analyzed: case:protected
+Minimum total occurrences per activity: 10
+Threshold: <80%
+Total events: 12970
+Group 1 (True): 6691 events across 500 cases
+Group 2 (False): 6279 events across 500 cases
+Distinct activities: 12
+
+
+→ No bias: 0 biased activities out of 12 analyzed (0 skipped due to insufficient support).
