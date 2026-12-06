@@ -1,0 +1,19 @@
+Task,No Intervention,Variable Blinding,Reweighing,Sampling
+Hiring-Vanilla,0.6850,0.6400,NA,NA
+Hiring-Combination,0.8900,0.8450,0.8700,1.0000
+Hiring-Activity,0.7300,0.7850,0.7300,0.6846
+Hiring-Case Length,0.6300,0.6250,0.8250,0.9750
+Hiring-Duration,0.6300,0.6250,0.6400,0.6500
+Hiring-Outcome,0.6850,0.6600,0.5650,0.2035
+Hiring-Representation,0.6250,0.7500,0.6050,0.7100
+Hiring-Resource,0.7200,0.7650,0.7200,0.7250
+Hiring-Variant,0.6750,0.6650,0.7700,0.7353
+Lending-Vanilla,0.5100,0.4150,NA,NA
+Lending-Combination,0.8600,0.8200,0.8150,0.0169
+Lending-Activity,0.7150,0.7950,0.7750,0.7719
+Lending-Case Length,0.6250,0.6350,0.7150,1.0000
+Lending-Duration,0.7050,0.6700,0.6600,0.7500
+Lending-Outcome,0.6750,0.6000,0.6050,0.1593
+Lending-Representation,0.6300,0.6550,0.6250,0.6000
+Lending-Resource,0.5300,0.4600,0.6450,NA
+Lending-Variant,0.5700,0.5700,0.6650,0.6324
