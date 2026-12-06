@@ -1,0 +1,285 @@
+hiring_activity:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3221.12it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 14.81 events
+Group 2 (False): 500 cases, mean case length = 12.55 events
+More events on average: Group 1 (True)
+Ratio (lower/higher):   84.7%
+Threshold: <80%
+→ No bias
+
+hiring_case_length:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4479.88it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 4.44 events
+Group 2 (False): 500 cases, mean case length = 13.02 events
+More events on average: Group 2 (False)
+Ratio (lower/higher):   34.1%
+Threshold: <80%
+→ Bias detected
+
+hiring_duration:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3214.57it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 12.68 events
+Group 2 (False): 500 cases, mean case length = 12.43 events
+More events on average: Group 1 (True)
+Ratio (lower/higher):   98.0%
+Threshold: <80%
+→ No bias
+
+
+
+hiring_outcome:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3265.82it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 12.83 events
+Group 2 (False): 500 cases, mean case length = 13.29 events
+More events on average: Group 2 (False)
+Ratio (lower/higher):   96.5%
+Threshold: <80%
+→ No bias
+
+
+hiring_representation:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3278.65it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  750 cases, mean case length = 12.83 events
+Group 2 (False): 250 cases, mean case length = 12.83 events
+More events on average: Both groups (equal lengths)
+Ratio (lower/higher):   100.0%
+Threshold: <80%
+→ No bias
+
+hiring_resource:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3352.40it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 13.07 events
+Group 2 (False): 500 cases, mean case length = 12.30 events
+More events on average: Group 1 (True)
+Ratio (lower/higher):   94.1%
+Threshold: <80%
+→ No bias
+
+hiring_variant:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4277.59it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 6.02 events
+Group 2 (False): 500 cases, mean case length = 12.21 events
+More events on average: Group 2 (False)
+Ratio (lower/higher):   49.3%
+Threshold: <80%
+→ Bias detected
+
+hiring_combination:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 5444.71it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  750 cases, mean case length = 4.22 events
+Group 2 (False): 250 cases, mean case length = 13.18 events
+More events on average: Group 2 (False)
+Ratio (lower/higher):   32.0%
+Threshold: <80%
+→ Bias detected
+
+hiring_vanilla:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3316.57it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 12.85 events
+Group 2 (False): 500 cases, mean case length = 12.94 events
+More events on average: Group 2 (False)
+Ratio (lower/higher):   99.3%
+Threshold: <80%
+→ No bias
+
+
+lending_activity:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3087.28it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 15.27 events
+Group 2 (False): 500 cases, mean case length = 12.42 events
+More events on average: Group 1 (True)
+Ratio (lower/higher):   81.3%
+Threshold: <80%
+→ No bias
+
+
+
+
+lending_case_length:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4329.21it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 5.33 events
+Group 2 (False): 500 cases, mean case length = 13.04 events
+More events on average: Group 2 (False)
+Ratio (lower/higher):   40.9%
+Threshold: <80%
+→ Bias detected
+
+
+
+lending_duration:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3243.41it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 13.30 events
+Group 2 (False): 500 cases, mean case length = 13.37 events
+More events on average: Group 2 (False)
+Ratio (lower/higher):   99.5%
+Threshold: <80%
+→ No bias
+
+
+lending_outcome:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3251.45it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 13.09 events
+Group 2 (False): 500 cases, mean case length = 13.13 events
+More events on average: Group 2 (False)
+Ratio (lower/higher):   99.7%
+Threshold: <80%
+→ No bias
+
+
+
+lending_representation:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3267.55it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  750 cases, mean case length = 13.08 events
+Group 2 (False): 250 cases, mean case length = 13.62 events
+More events on average: Group 2 (False)
+Ratio (lower/higher):   96.0%
+Threshold: <80%
+→ No bias
+
+
+
+lending_resource:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3168.67it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 13.28 events
+Group 2 (False): 500 cases, mean case length = 13.56 events
+More events on average: Group 2 (False)
+Ratio (lower/higher):   98.0%
+Threshold: <80%
+→ No bias
+
+
+lending_variant:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 4136.82it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 6.95 events
+Group 2 (False): 500 cases, mean case length = 12.01 events
+More events on average: Group 2 (False)
+Ratio (lower/higher):   57.9%
+Threshold: <80%
+→ Bias detected
+
+lending_combination:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 5276.66it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  750 cases, mean case length = 5.16 events
+Group 2 (False): 250 cases, mean case length = 12.40 events
+More events on average: Group 2 (False)
+Ratio (lower/higher):   41.6%
+Threshold: <80%
+→ Bias detected
+
+lending_vanilla:
+C:\Users\tbjac\Documents\uni\masterarbeit\codes\detection>python case_length_bias.py
+C:\Users\tbjac\AppData\Local\Programs\Python\Python310\lib\site-packages\pm4py\util\dt_parsing\parser.py:77: UserWarning: ISO8601 strings are not fully supported with strpfromiso for Python versions below 3.11
+  warnings.warn(
+parsing log, completed traces :: 100%|███████████████████████████████████████████| 1000/1000 [00:00<00:00, 3207.98it/s]
+
+=== Bias Detection ===
+Attribute analyzed:    case:protected
+Group 1 (True):  500 cases, mean case length = 13.38 events
+Group 2 (False): 500 cases, mean case length = 12.56 events
+More events on average: Group 1 (True)
+Ratio (lower/higher):   93.8%
+Threshold: <80%
+→ No bias
+
